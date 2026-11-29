@@ -1,7 +1,7 @@
 {
   "item": {
     "name": "腕上漫画",
-    "description": "在Vela设备上浏览并本地保存在线漫画~ 当前版本：V2.3(396)",
+    "description": "在Vela设备上浏览并本地保存在线漫画~ 当前版本：V2.4(423)",
     "preview": [
       "preview.png",
       "more/pro.png",
@@ -24,36 +24,36 @@
   },
   "downloads": {
     "n67": {
-      "version": "2.3",
-      "file_name": "moe.yzf.comic.release.2.3.rpk"
+      "version": "2.4",
+      "file_name": "moe.yzf.comic.release.2.4.rpk"
     },
     "o65": {
-      "version": "2.3",
-      "file_name": "moe.yzf.comic.release.2.3.rpk"
+      "version": "2.4",
+      "file_name": "moe.yzf.comic.release.2.4.rpk"
     },
     "o65m": {
-      "version": "2.3",
-      "file_name": "moe.yzf.comic.release.2.3.rpk"
+      "version": "2.4",
+      "file_name": "moe.yzf.comic.release.2.4.rpk"
     },
     "p65": {
-      "version": "2.3",
-      "file_name": "moe.yzf.comic.release.2.3.rpk"
+      "version": "2.4",
+      "file_name": "moe.yzf.comic.release.2.4.rpk"
     },
     "n62": {
-      "version": "2.3",
-      "file_name": "moe.yzf.comic.release.2.3.rpk"
+      "version": "2.4",
+      "file_name": "moe.yzf.comic.release.2.4.rpk"
     },
     "o62": {
-      "version": "2.3",
-      "file_name": "moe.yzf.comic.release.2.3.rpk"
+      "version": "2.4",
+      "file_name": "moe.yzf.comic.release.2.4.rpk"
     },
     "o62m": {
-      "version": "2.3",
-      "file_name": "moe.yzf.comic.release.2.3.rpk"
+      "version": "2.4",
+      "file_name": "moe.yzf.comic.release.2.4.rpk"
     },
     "p62": {
-      "version": "2.3",
-      "file_name": "moe.yzf.comic.release.2.3.rpk"
+      "version": "2.4",
+      "file_name": "moe.yzf.comic.release.2.4.rpk"
     }
   }
 }
